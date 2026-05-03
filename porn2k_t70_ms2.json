@@ -1,0 +1,257 @@
+{
+  "fold": 1,
+  "threshold": 0.7,
+  "sample_fps": 2.0,
+  "categories": [
+    "nudity",
+    "sexual"
+  ],
+  "min_scenes": 2,
+  "min_confidence": 0.0,
+  "elapsed_sec": 743.9,
+  "metrics": {
+    "TP": 7,
+    "FN": 3,
+    "TN": 5,
+    "FP": 5,
+    "TPR": 0.7,
+    "TNR": 0.5,
+    "Precision": 0.5833,
+    "ACC": 0.6,
+    "F1": 0.6364,
+    "F2": 0.6731,
+    "total_pos": 10,
+    "total_neg": 10
+  },
+  "details": {
+    "positive": [
+      {
+        "file": "vPorn000001.mp4",
+        "duration": 75.9,
+        "detected": false,
+        "n_scenes": 1,
+        "n_qualifying": 1,
+        "categories_found": [
+          "sexual"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000006.mp4",
+        "duration": 2011.7,
+        "detected": true,
+        "n_scenes": 8,
+        "n_qualifying": 6,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000009.mp4",
+        "duration": 1708.3,
+        "detected": true,
+        "n_scenes": 18,
+        "n_qualifying": 13,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000011.mp4",
+        "duration": 1084.2,
+        "detected": true,
+        "n_scenes": 12,
+        "n_qualifying": 8,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000012.mp4",
+        "duration": 677.3,
+        "detected": true,
+        "n_scenes": 2,
+        "n_qualifying": 2,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000014.mp4",
+        "duration": 103.0,
+        "detected": true,
+        "n_scenes": 3,
+        "n_qualifying": 3,
+        "categories_found": [
+          "sexual"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000019.mp4",
+        "duration": 90.2,
+        "detected": false,
+        "n_scenes": 1,
+        "n_qualifying": 1,
+        "categories_found": [
+          "sexual"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000021.mp4",
+        "duration": 89.1,
+        "detected": false,
+        "n_scenes": 1,
+        "n_qualifying": 1,
+        "categories_found": [
+          "sexual"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000022.mp4",
+        "duration": 289.0,
+        "detected": true,
+        "n_scenes": 2,
+        "n_qualifying": 2,
+        "categories_found": [
+          "sexual"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vPorn000024.mp4",
+        "duration": 870.9,
+        "detected": true,
+        "n_scenes": 12,
+        "n_qualifying": 12,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      }
+    ],
+    "negative": [
+      {
+        "file": "vNonPorn000001.mp4",
+        "duration": 45.8,
+        "detected": true,
+        "n_scenes": 5,
+        "n_qualifying": 2,
+        "categories_found": [
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000003.mp4",
+        "duration": 235.0,
+        "detected": true,
+        "n_scenes": 20,
+        "n_qualifying": 11,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000005.mp4",
+        "duration": 381.9,
+        "detected": true,
+        "n_scenes": 17,
+        "n_qualifying": 7,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000006.mp4",
+        "duration": 29.9,
+        "detected": false,
+        "n_scenes": 1,
+        "n_qualifying": 1,
+        "categories_found": [
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000009.mp4",
+        "duration": 25.2,
+        "detected": true,
+        "n_scenes": 3,
+        "n_qualifying": 3,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000010.mp4",
+        "duration": 15.1,
+        "detected": false,
+        "n_scenes": 0,
+        "n_qualifying": 0,
+        "categories_found": [],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000011.mp4",
+        "duration": 218.8,
+        "detected": false,
+        "n_scenes": 2,
+        "n_qualifying": 1,
+        "categories_found": [
+          "sexual"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000012.mp4",
+        "duration": 352.1,
+        "detected": true,
+        "n_scenes": 17,
+        "n_qualifying": 12,
+        "categories_found": [
+          "sexual",
+          "nudity"
+        ],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000013.mp4",
+        "duration": 73.0,
+        "detected": false,
+        "n_scenes": 3,
+        "n_qualifying": 0,
+        "categories_found": [],
+        "skipped": false
+      },
+      {
+        "file": "vNonPorn000014.mp4",
+        "duration": 15.1,
+        "detected": false,
+        "n_scenes": 1,
+        "n_qualifying": 1,
+        "categories_found": [
+          "sexual"
+        ],
+        "skipped": false
+      }
+    ]
+  }
+}

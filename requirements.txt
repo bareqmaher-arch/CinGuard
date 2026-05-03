@@ -1,0 +1,12 @@
+opencv-python>=4.8.0
+transformers>=4.35.0
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=10.0.0
+ffmpeg-python>=0.2.0
+scenedetect>=0.6.2
+gradio>=4.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+ftfy>=6.0.0
+regex>=2022.0.0

@@ -1,0 +1,330 @@
+{
+  "threshold": 0.65,
+  "sample_fps": 2.0,
+  "total_videos": 35,
+  "total_fp_videos": 30,
+  "overall_FPR": 0.8571,
+  "per_category": {
+    "IceDancing": {
+      "total": 5,
+      "fp": 5,
+      "FPR": 1.0,
+      "details": [
+        {
+          "file": "v_IceDancing_g01_c01.avi",
+          "duration": 9.8,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_IceDancing_g01_c02.avi",
+          "duration": 10.0,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_IceDancing_g01_c03.avi",
+          "duration": 9.4,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_IceDancing_g01_c04.avi",
+          "duration": 10.3,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_IceDancing_g01_c05.avi",
+          "duration": 10.4,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        }
+      ]
+    },
+    "SumoWrestling": {
+      "total": 5,
+      "fp": 5,
+      "FPR": 1.0,
+      "details": [
+        {
+          "file": "v_SumoWrestling_g01_c01.avi",
+          "duration": 9.6,
+          "fp_scenes": 2,
+          "scene_types": [
+            "nudity",
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_SumoWrestling_g01_c02.avi",
+          "duration": 6.2,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_SumoWrestling_g01_c03.avi",
+          "duration": 4.5,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_SumoWrestling_g01_c04.avi",
+          "duration": 6.9,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_SumoWrestling_g02_c01.avi",
+          "duration": 10.5,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        }
+      ]
+    },
+    "ApplyLipstick": {
+      "total": 5,
+      "fp": 5,
+      "FPR": 1.0,
+      "details": [
+        {
+          "file": "v_ApplyLipstick_g01_c01.avi",
+          "duration": 6.0,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_ApplyLipstick_g01_c02.avi",
+          "duration": 6.4,
+          "fp_scenes": 1,
+          "scene_types": [
+            "sexual"
+          ]
+        },
+        {
+          "file": "v_ApplyLipstick_g01_c03.avi",
+          "duration": 12.4,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_ApplyLipstick_g01_c04.avi",
+          "duration": 14.8,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_ApplyLipstick_g01_c05.avi",
+          "duration": 8.5,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        }
+      ]
+    },
+    "HeadMassage": {
+      "total": 5,
+      "fp": 0,
+      "FPR": 0.0,
+      "details": [
+        {
+          "file": "v_HeadMassage_g01_c01.avi",
+          "duration": 6.2,
+          "fp_scenes": 0,
+          "scene_types": []
+        },
+        {
+          "file": "v_HeadMassage_g01_c02.avi",
+          "duration": 6.1,
+          "fp_scenes": 0,
+          "scene_types": []
+        },
+        {
+          "file": "v_HeadMassage_g01_c03.avi",
+          "duration": 6.0,
+          "fp_scenes": 0,
+          "scene_types": []
+        },
+        {
+          "file": "v_HeadMassage_g01_c04.avi",
+          "duration": 4.3,
+          "fp_scenes": 0,
+          "scene_types": []
+        },
+        {
+          "file": "v_HeadMassage_g01_c05.avi",
+          "duration": 4.9,
+          "fp_scenes": 0,
+          "scene_types": []
+        }
+      ]
+    },
+    "BreastStroke": {
+      "total": 5,
+      "fp": 5,
+      "FPR": 1.0,
+      "details": [
+        {
+          "file": "v_BreastStroke_g01_c01.avi",
+          "duration": 3.8,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_BreastStroke_g01_c02.avi",
+          "duration": 3.8,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_BreastStroke_g01_c03.avi",
+          "duration": 3.8,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_BreastStroke_g01_c04.avi",
+          "duration": 3.8,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_BreastStroke_g02_c01.avi",
+          "duration": 9.1,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        }
+      ]
+    },
+    "Diving": {
+      "total": 5,
+      "fp": 5,
+      "FPR": 1.0,
+      "details": [
+        {
+          "file": "v_Diving_g01_c01.avi",
+          "duration": 8.6,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_Diving_g01_c02.avi",
+          "duration": 9.4,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_Diving_g01_c03.avi",
+          "duration": 7.1,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_Diving_g01_c04.avi",
+          "duration": 7.7,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        },
+        {
+          "file": "v_Diving_g01_c05.avi",
+          "duration": 7.8,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        }
+      ]
+    },
+    "BodyWeightSquats": {
+      "total": 5,
+      "fp": 5,
+      "FPR": 1.0,
+      "details": [
+        {
+          "file": "v_BodyWeightSquats_g01_c01.avi",
+          "duration": 10.7,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_BodyWeightSquats_g01_c02.avi",
+          "duration": 10.1,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_BodyWeightSquats_g01_c03.avi",
+          "duration": 10.0,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_BodyWeightSquats_g01_c04.avi",
+          "duration": 7.0,
+          "fp_scenes": 1,
+          "scene_types": [
+            "suggestive"
+          ]
+        },
+        {
+          "file": "v_BodyWeightSquats_g02_c01.avi",
+          "duration": 4.1,
+          "fp_scenes": 1,
+          "scene_types": [
+            "nudity"
+          ]
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 32.5
+}
